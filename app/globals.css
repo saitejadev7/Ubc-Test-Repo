@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-frame: var(--frame);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--surface);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--surface);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--primary-foreground);
+  --color-destructive: var(--danger);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--primary);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+  --color-cyan: var(--cyan);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-glow: glow 3s ease-in-out infinite;
+  --animate-orbit-ring: orbit-ring 3.2s ease-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.35;
+    }
+    50% {
+      transform: translateY(-14px);
+      opacity: 0.8;
+    }
+  }
+  @keyframes glow {
+    0%,
+    100% {
+      box-shadow: 0 0 40px 6px rgb(124 58 237 / 0.45);
+    }
+    50% {
+      box-shadow: 0 0 70px 14px rgb(124 58 237 / 0.7);
+    }
+  }
+  @keyframes orbit-ring {
+    0% {
+      transform: scale(0.85);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.35);
+      opacity: 0;
+    }
+  }
+}
+
+:root {
+  color-scheme: dark;
+  --radius: 0.75rem;
+  --background: #0f0a1f;
+  --frame: #120a26;
+  --card: #1a1132;
+  --surface: #221840;
+  --foreground: #ffffff;
+  --muted-foreground: #a8a1c6;
+  --primary: #8b5cf6;
+  --primary-foreground: #ffffff;
+  --accent: #c13ee0;
+  --border: rgb(139 92 246 / 0.22);
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #3b82f6;
+  --cyan: #22d3ee;
+}
+
+.elly-light {
+  color-scheme: light;
+  --frame: #f6f3ff;
+  --card: #ffffff;
+  --surface: #ede7ff;
+  --foreground: #1b1235;
+  --muted-foreground: #645d82;
+  --border: rgb(139 92 246 / 0.28);
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --info: #2563eb;
+  --cyan: #0891b2;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body {
+    @apply h-full overflow-hidden;
+  }
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+}
