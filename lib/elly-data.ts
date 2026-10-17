@@ -132,15 +132,15 @@ export const forecast = {
   ],
 }
 
-export const workspaceModules: { label: string; detail: string; icon: LucideIcon; tone: Tone }[] = [
-  { label: 'Financial Center', detail: 'Projections, Budgets, Cash Flow', icon: FileText, tone: 'green' },
-  { label: 'Investments', detail: 'Portfolio, Holdings, Performance', icon: ChartPie, tone: 'amber' },
-  { label: 'Market Research', detail: 'Trends, Competitors, Opportunities', icon: Globe, tone: 'blue' },
-  { label: 'Productivity', detail: 'Projects, Tasks, Time Tracking', icon: Timer, tone: 'violet' },
-  { label: 'Universal Generator', detail: 'Invoices, Plans, PPT, Excel', icon: Sparkles, tone: 'pink' },
-  { label: 'Knowledge & Learning', detail: 'ELLY Chat, Resources, Frameworks', icon: BookOpen, tone: 'cyan' },
-  { label: 'Documents Vault', detail: 'Files, Reports, Contracts', icon: Archive, tone: 'amber' },
-  { label: 'Collaboration', detail: 'Teams, Share, Comments', icon: Users, tone: 'blue' },
+export const workspaceModules: { label: string; detail: string; icon: LucideIcon; tone: Tone; link: string }[] = [
+  { label: 'Financial Center', detail: 'Projections, Budgets, Cash Flow', icon: FileText, tone: 'green', link: "https://teamav2.vercel.app/" },
+  { label: 'Investments', detail: 'Portfolio, Holdings, Performance', icon: ChartPie, tone: 'amber', link: "https://teamav2.vercel.app/" },
+  { label: 'Market Research', detail: 'Trends, Competitors, Opportunities', icon: Globe, tone: 'blue', link: "https://mrauiv2.vercel.app/" },
+  { label: 'Productivity', detail: 'Projects, Tasks, Time Tracking', icon: Timer, tone: 'violet', link: "https://universalgenuiv2-b32r.vercel.app/" },
+  { label: 'Universal Generator', detail: 'Invoices, Plans, PPT, Excel', icon: Sparkles, tone: 'pink', link: "https://universalgenuiv2.vercel.app/" },
+  { label: 'Knowledge & Learning', detail: 'ELLY Chat, Resources, Frameworks', icon: BookOpen, tone: 'cyan', link: "" },
+  { label: 'Documents Vault', detail: 'Files, Reports, Contracts', icon: Archive, tone: 'amber', link: "" },
+  { label: 'Collaboration', detail: 'Teams, Share, Comments', icon: Users, tone: 'blue', link: "" },
 ]
 
 export const recentFiles: { name: string; time: string; badge: string; color: string }[] = [

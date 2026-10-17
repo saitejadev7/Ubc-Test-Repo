@@ -57,7 +57,9 @@ export function WorkspaceTab() {
             <li key={m.label}>
               <button
                 type="button"
-                onClick={() => setModule(m)}
+                onClick={() => {
+                  window.location.href = m.link;
+                }}  
                 className="flex h-full w-full flex-col items-center gap-1.5 rounded-2xl bg-card/90 px-1 py-2.5 text-center transition-colors hover:bg-surface"
               >
                 <IconTile icon={m.icon} tone={m.tone} className="size-9 rounded-xl" />
