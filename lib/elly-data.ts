@@ -133,9 +133,9 @@ export const forecast = {
 }
 
 export const workspaceModules: { label: string; detail: string; icon: LucideIcon; tone: Tone; link: string }[] = [
-  { label: 'Financial Center', detail: 'Projections, Budgets, Cash Flow', icon: FileText, tone: 'green', link: "https://teamav2.vercel.app/" },
-  { label: 'Investments', detail: 'Portfolio, Holdings, Performance', icon: ChartPie, tone: 'amber', link: "https://teamav2.vercel.app/" },
-  { label: 'Market Research', detail: 'Trends, Competitors, Opportunities', icon: Globe, tone: 'blue', link: "https://mrauiv2.vercel.app/" },
+  { label: 'Financial Center', detail: 'Projections, Budgets, Cash Flow', icon: FileText, tone: 'green', link: "https://teamaf1f4ui.vercel.app/" },
+  { label: 'Investments', detail: 'Portfolio, Holdings, Performance', icon: ChartPie, tone: 'amber', link: "https://teamaf1f4ui.vercel.app/" },
+  { label: 'Market Research', detail: 'Trends, Competitors, Opportunities', icon: Globe, tone: 'blue', link: "https://mraui3.vercel.app/" },
   { label: 'Productivity', detail: 'Projects, Tasks, Time Tracking', icon: Timer, tone: 'violet', link: "https://universalgenuiv2-b32r.vercel.app/" },
   { label: 'Universal Generator', detail: 'Invoices, Plans, PPT, Excel', icon: Sparkles, tone: 'pink', link: "https://universalgenuiv2.vercel.app/" },
   { label: 'Knowledge & Learning', detail: 'ELLY Chat, Resources, Frameworks', icon: BookOpen, tone: 'cyan', link: "" },
