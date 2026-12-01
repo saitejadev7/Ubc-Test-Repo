@@ -114,12 +114,24 @@ class AIInsightItem {
   });
 }
 
+enum LocalFeature {
+  none,
+  financialCenter,
+  personalFinance,
+  investments,
+  revenueTracking,
+  marketResearch,
+  productivity,
+  universalGenerator,
+}
+
 class WorkspaceModule {
   final String label;
   final String detail;
   final IconData icon;
   final Tone tone;
   final String link;
+  final LocalFeature feature;
 
   const WorkspaceModule({
     required this.label,
@@ -127,6 +139,7 @@ class WorkspaceModule {
     required this.icon,
     required this.tone,
     required this.link,
+    this.feature = LocalFeature.none,
   });
 }
 
@@ -426,35 +439,40 @@ class EllyData {
       detail: 'Projections, Budgets, Cash Flow',
       icon: LucideIcons.fileText,
       tone: Tone.green,
-      link: 'https://teamaf1f4ui.vercel.app/',
+      link: '',
+      feature: LocalFeature.financialCenter,
     ),
     WorkspaceModule(
       label: 'Investments',
       detail: 'Portfolio, Holdings, Performance',
       icon: LucideIcons.pieChart,
       tone: Tone.amber,
-      link: 'https://teamaf1f4ui.vercel.app/',
+      link: '',
+      feature: LocalFeature.investments,
     ),
     WorkspaceModule(
       label: 'Market Research',
       detail: 'Trends, Competitors, Opportunities',
       icon: LucideIcons.globe,
       tone: Tone.blue,
-      link: 'https://mraui3.vercel.app/',
+      link: '',
+      feature: LocalFeature.marketResearch,
     ),
     WorkspaceModule(
       label: 'Productivity',
       detail: 'Projects, Tasks, Time Tracking',
       icon: LucideIcons.clock,
       tone: Tone.violet,
-      link: 'https://universalgenuiv2-b32r.vercel.app/',
+      link: '',
+      feature: LocalFeature.productivity,
     ),
     WorkspaceModule(
       label: 'Universal Generator',
       detail: 'Invoices, Plans, PPT, Excel',
       icon: LucideIcons.sparkles,
       tone: Tone.pink,
-      link: 'https://universalgenuiv2.vercel.app/',
+      link: '',
+      feature: LocalFeature.universalGenerator,
     ),
     WorkspaceModule(
       label: 'Knowledge & Learning',
@@ -464,18 +482,20 @@ class EllyData {
       link: '',
     ),
     WorkspaceModule(
-      label: 'Documents Vault',
-      detail: 'Files, Reports, Contracts',
-      icon: LucideIcons.archive,
+      label: 'Personal Finance',
+      detail: 'Budgets, Expenses, Savings',
+      icon: LucideIcons.wallet,
       tone: Tone.amber,
       link: '',
+      feature: LocalFeature.personalFinance,
     ),
     WorkspaceModule(
-      label: 'Collaboration',
-      detail: 'Teams, Share, Comments',
-      icon: LucideIcons.users,
+      label: 'Revenue Tracking',
+      detail: 'Streams, MRR, Transactions',
+      icon: LucideIcons.banknote,
       tone: Tone.blue,
       link: '',
+      feature: LocalFeature.revenueTracking,
     ),
   ];
 

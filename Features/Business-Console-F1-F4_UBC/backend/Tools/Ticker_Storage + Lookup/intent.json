@@ -1,0 +1,16 @@
+{
+    "intent": [
+        "news"
+    ],
+    "timeframe": {
+        "relative": "unknown",
+        "value": "unknown",
+        "unit": "unknown",
+        "explicit_date": "unknown"
+    },
+    "query": "Between Cisco and Chevron, I'd like to see what's been happening recently with both of them.",
+    "tickers": [
+        "CSCO",
+        "CVX"
+    ]
+}

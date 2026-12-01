@@ -1,10 +1,10 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=C:\src\flutter"
-export "FLUTTER_APPLICATION_PATH=C:\Ew\business-console-ui\elly_business_console"
-export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=C:\Ew\business-console-ui\elly_business_console\ios\Flutter\ephemeral\Packages\.packages\FlutterFramework"
+export "FLUTTER_ROOT=/home/codespace/flutter"
+export "FLUTTER_APPLICATION_PATH=/workspaces/Ubc-Test-Repo/UBC-Test"
+export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/workspaces/Ubc-Test-Repo/UBC-Test/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
-export "FLUTTER_TARGET=lib\main.dart"
+export "FLUTTER_TARGET=lib/main.dart"
 export "FLUTTER_BUILD_DIR=build"
 export "FLUTTER_BUILD_NAME=1.0.0"
 export "FLUTTER_BUILD_NUMBER=1"

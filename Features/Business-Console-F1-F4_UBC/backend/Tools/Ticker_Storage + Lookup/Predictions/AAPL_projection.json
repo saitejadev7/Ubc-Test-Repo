@@ -1,0 +1,24 @@
+{
+    "ticker": "AAPL",
+    "last_known_date": "2026-09-24",
+    "last_known_price": 335.92,
+    "projection_start": "2026-09-26",
+    "projection_end": "2027-03-26",
+    "start_price_predicted": 313.98,
+    "end_price_predicted": 341.28,
+    "predicted_change": 5.36,
+    "predicted_change_pct": 1.6,
+    "max_price": {
+        "date": "2027-02-15",
+        "value": 347.56
+    },
+    "min_price": {
+        "date": "2026-09-26",
+        "value": 313.98
+    },
+    "average_price_predicted": 334.46,
+    "confidence_interval_at_end": {
+        "lower": 322.36,
+        "upper": 360.09
+    }
+}

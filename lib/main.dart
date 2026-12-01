@@ -1,10 +1,12 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'core/theme/app_theme.dart';
+import 'features/business_console/core/prefs.dart';
 import 'screens/main_shell.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await Prefs.init();
   runApp(const EllyApp());
 }
 

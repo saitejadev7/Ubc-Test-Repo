@@ -3,6 +3,10 @@ import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../../core/constants/elly_data.dart';
 import '../../../../core/theme/app_colors.dart';
+import '../../../features/business_console/business_console_entry.dart';
+import '../../../../features/market_research/market_research_entry.dart';
+import '../../../../features/productivity/productivity_entry.dart';
+import '../../../../features/universal_generator/universal_generator_entry.dart';
 import '../../../../widgets/primitives.dart';
 
 class WorkspaceTab extends StatefulWidget {
@@ -23,6 +27,40 @@ class _WorkspaceTabState extends State<WorkspaceTab> {
   String _selectedView = 'files';
 
   Future<void> _handleModuleClick(WorkspaceModule m) async {
+    if (m.feature != LocalFeature.none) {
+      Widget? target;
+      switch (m.feature) {
+        case LocalFeature.financialCenter:
+          target = const FinancialCenterEntry();
+          break;
+        case LocalFeature.personalFinance:
+          target = const PersonalFinanceEntry();
+          break;
+        case LocalFeature.investments:
+          target = const InvestmentsEntry();
+          break;
+        case LocalFeature.revenueTracking:
+          target = const RevenueTrackingEntry();
+          break;
+        case LocalFeature.marketResearch:
+          target = const MarketResearchEntry();
+          break;
+        case LocalFeature.productivity:
+          target = const ProductivityEntry();
+          break;
+        case LocalFeature.universalGenerator:
+          target = const UniversalGeneratorEntry();
+          break;
+        case LocalFeature.none:
+          break;
+      }
+      if (target != null && mounted) {
+        await Navigator.of(context).push(
+          MaterialPageRoute(builder: (_) => target!),
+        );
+        return;
+      }
+    }
     if (m.link.isNotEmpty) {
       final uri = Uri.parse(m.link);
       if (await canLaunchUrl(uri)) {

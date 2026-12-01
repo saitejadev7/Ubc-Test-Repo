@@ -4,6 +4,9 @@
 *.pyc
 *.swp
 .DS_Store
+.env
+**/.env
+.venv/
 .atom/
 .build/
 .buildlog/
@@ -40,3 +43,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+.venv/
+**/build/
+**/.dart_tool/
+**/node_modules/
+**/.env
+*.zip
